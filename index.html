@@ -3,62 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<!-- ===== SEO: Title & Description ===== -->
-<title>Storys — Premium Game Studio & Software Developer</title>
-<meta name="description" content="Storys is an independent game studio and software developer founded in 2024 by Buster R Moon. Creators of the I Frame Engine. Contact: storysinteractive4@gmail.com">
-<meta name="keywords" content="Storys, game studio, game engine, I Frame Engine, software developer, indie game, Buster R Moon, FNAF, Iran game studio">
-<meta name="author" content="Buster R Moon">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="contact" content="storysinteractive4@gmail.com">
-<meta name="theme-color" content="#4eb2e4">
-
-<!-- ===== Canonical (دامنه‌ت رو جایگزین کن) ===== -->
-<link rel="canonical" href="https://YOUR-DOMAIN.com/">
-
-<!-- ===== Open Graph ===== -->
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Storys">
-<meta property="og:title" content="Storys — Premium Game Studio">
-<meta property="og:description" content="Build worlds. Code the impossible. Independent game studio and software developer. Contact: storysinteractive4@gmail.com">
-<meta property="og:url" content="https://YOUR-DOMAIN.com/">
-<meta property="og:locale" content="en_US">
-<!-- <meta property="og:image" content="https://YOUR-DOMAIN.com/og-image.png"> -->
-
-<!-- ===== Twitter Card ===== -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Storys — Premium Game Studio">
-<meta name="twitter:description" content="Build worlds. Code the impossible. Independent game studio & software developer.">
-<!-- <meta name="twitter:image" content="https://YOUR-DOMAIN.com/og-image.png"> -->
-
-<!-- ===== JSON-LD: Organization ===== -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Storys",
-  "alternateName": "Storys Interactive",
-  "url": "https://YOUR-DOMAIN.com/",
-  "email": "storysinteractive4@gmail.com",
-  "foundingDate": "2024",
-  "founder": {
-    "@type": "Person",
-    "name": "Buster R Moon"
-  },
-  "address": {
-    "@type": "PostalAddress",
-    "addressCountry": "IR"
-  },
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "email": "storysinteractive4@gmail.com",
-    "contactType": "customer support",
-    "availableLanguage": ["English", "Persian"]
-  },
-  "sameAs": []
-}
-</script>
-
+<title>Storys — Premium Game Studio</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -344,14 +289,14 @@
       Storys
     </div>
     
-    <nav aria-label="Main navigation">
+    <nav>
       <button onclick="showPage('home')" class="active" id="btn-home">Home</button>
       <button onclick="showPage('news')" id="btn-news">News</button>
       <button onclick="showPage('software')" id="btn-software">Software</button>
-      <button onclick="showPage('about')" id="btn-about">About &amp; Contact Us</button>
+      <button onclick="showPage('about')" id="btn-about">About & Contact Us</button>
     </nav>
 
-    <button class="btn-dark" onclick="showPage('about')" aria-label="Go to About Us page">
+    <button class="btn-dark" onclick="showPage('about')">
       About Us
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
     </button>
@@ -359,7 +304,7 @@
 
   <main>
     <!-- Home Page -->
-    <section id="home" class="page-section active">
+    <div id="home" class="page-section active">
       <div class="hero-content">
         <!-- متن شعار جدید و قدرتمند -->
         <h1>Build worlds.<br>Code the impossible.</h1>
@@ -376,10 +321,10 @@
           </button>
         </div>
       </div>
-    </section>
+    </div>
 
     <!-- Software Page -->
-    <section id="software" class="page-section">
+    <div id="software" class="page-section">
       <div class="glass-card">
         <h2>I Frame Engine</h2>
         <p>Storys' powerful standalone engine for building interactive and text-based games. Designed so you can create entire worlds without the need for complex coding.</p>
@@ -411,10 +356,10 @@
           Download Engine (.exe)
         </a>
       </div>
-    </section>
+    </div>
 
     <!-- News Page -->
-    <section id="news" class="page-section">
+    <div id="news" class="page-section">
       <div class="glass-card">
         <h2>Studio News</h2>
 
@@ -426,7 +371,7 @@
             Storys states its position on the naming of <strong>Al-Qadisiyah Club</strong>. "Al-Qadisiyah" is not a generic name — it refers specifically to the 7th-century <strong>Battle of al-Qadisiyah</strong>, a war marked by brutal killings and violent acts. We do not accuse the club itself; we criticize the <strong>choice of this name</strong> and its controversial historical connotations. The failure of the country of origin to address this matter reflects a <strong>systematic disregard for national sensitivities</strong>.
           </p>
         </div>
-        
+
         <div class="news-item">
           <div class="news-date">October 26, 2026</div>
           <div class="news-title">Community Showcase: FNAF Reimagined</div>
@@ -439,12 +384,12 @@
           <p>Our standalone game engine is now available for download. This release includes procedural audio generation and a robust branching script system.</p>
         </div>
       </div>
-    </section>
+    </div>
 
     <!-- About Page -->
-    <section id="about" class="page-section">
+    <div id="about" class="page-section">
       <div class="glass-card">
-        <h2>About &amp; Contact Us</h2>
+        <h2>About & Contact Us</h2>
         <p>
           <strong>Storys</strong> was founded in <strong>2024</strong> by <strong>Buster R Moon</strong>. 
           The company is an independent studio based in <strong>Iran</strong>, focusing on infrastructure activities and the development of software tools and game engines.
@@ -457,7 +402,7 @@
           </a>
         </div>
       </div>
-    </section>
+    </div>
   </main>
 
   <script>
@@ -487,4 +432,4 @@
     }
   </script>
 </body>
-</html>
+  </html>
